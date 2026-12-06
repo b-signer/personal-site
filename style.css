@@ -295,7 +295,12 @@ a { color: inherit; }
   border-top: 1px solid var(--border);
   padding-top: 3rem;
 }
-.coursework .block-label { margin-bottom: 2rem; }
+.coursework .block-label { margin-bottom: 0.5rem; }
+.course-note {
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-bottom: 2rem;
+}
 
 .course-groups {
   display: grid;
@@ -319,6 +324,7 @@ a { color: inherit; }
   padding-left: 1rem;
   position: relative;
 }
+.course-group li.upcoming { font-style: italic; }
 .course-group li::before {
   content: '';
   position: absolute;
